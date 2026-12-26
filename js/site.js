@@ -223,12 +223,13 @@
         return;
       }
       if (F.formEndpoint) {
-        out.textContent = "Sending...";
+        out.textContent = "Sending... this can take a minute.";
         btn.disabled = true;                                  // a double click must not send the enquiry twice
         var json = {};
         d.forEach(function (v, k) { if (typeof v === "string") json[k] = v; });
         var req = uploads ? { method: "POST", body: d, headers: { Accept: "application/json" } }
           : { method: "POST", body: JSON.stringify(json), headers: { Accept: "application/json", "Content-Type": "application/json" } };
+        if (window.AbortSignal && AbortSignal.timeout) req.signal = AbortSignal.timeout(120000);   // FormSubmit has taken 70 s to answer
         fetch(F.formEndpoint, req)
           .then(function (r) {
             return r.json().catch(function () { return {}; }).then(function (j) {
