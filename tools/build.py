@@ -1,6 +1,7 @@
 """Rebuild project pages, sitemap.xml and asset version stamps from js/projects-data.js.
 
 Add or edit an entry in js/projects-data.js, then run:  python tools/build.py
+Set "hidden": true on an entry to take it off the site without deleting it.
 """
 import glob
 import hashlib
@@ -23,6 +24,7 @@ def write(p, s):
 
 url = re.search(r'siteUrl:\s*"([^"]*)"', read("js/config.js")).group(1).rstrip("/")
 projects = json.loads(re.search(r"window.PROJECTS = (\[.*\]);", read("js/projects-data.js"), re.S).group(1))
+projects = [p for p in projects if not p.get("hidden")]
 
 PAGE = """<!doctype html>
 <html lang="en">

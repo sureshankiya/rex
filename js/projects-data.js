@@ -2674,6 +2674,7 @@ window.PROJECTS = [
   },
   {
     "id": "clear-span-beam-oregon",
+    "hidden": true,
     "title": "Clear-Span LVL Beam Installation",
     "city": "Oregon",
     "category": "Additions, Remodels & Repairs",
@@ -2762,6 +2763,7 @@ window.PROJECTS = [
   },
   {
     "id": "lvl-beam-post-installation-kentucky",
+    "hidden": true,
     "title": "Deck Beam & Post Replacement with LVL",
     "city": "Kentucky",
     "category": "Additions, Remodels & Repairs",
@@ -2901,6 +2903,7 @@ window.PROJECTS = [
   },
   {
     "id": "rc-continuous-beam-en1992",
+    "hidden": true,
     "title": "RC Continuous Beam with Cantilevers — EN 1992 Design",
     "city": "",
     "category": "Structural Analysis & Modelling",

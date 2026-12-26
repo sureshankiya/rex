@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var F = window.FIRM || {};
-  var P = window.PROJECTS || [];
+  var P = (window.PROJECTS || []).filter(function (p) { return !p.hidden; });
   var CATS = window.CATEGORIES || [];
   var body = document.body;
   var page = body.getAttribute("data-page") || "";
