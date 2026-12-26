@@ -10,6 +10,336 @@ window.CATEGORIES = [
 ];
 window.PROJECTS = [
   {
+    "id": "steel-convenience-store-georgia",
+    "title": "Steel-Framed Convenience Store, 70' x 100'",
+    "city": "Stockbridge, GA",
+    "category": "Commercial & Industrial",
+    "featured": true,
+    "size": "70'×100' plan · 67'-9\" clear-span HSS trusses · T.O. parapet 18'-6\"",
+    "summary": "Complete structural set for a new single-story retail building: welded HSS roof trusses spanning up to 67'-9\", tension-only X-bracing for 150 mph wind, cold-formed steel bypass walls and spread footings sized for net uplift.",
+    "scope": [
+      "Pitched HSS trusses T1 (67'-9\") and T2 (57'-6\"): HSS 6×6×¼ chords, HSS 3×3×³⁄₁₆ webs, with camber and a bolted chord splice",
+      "HSS 6×6×¼ columns on ¾\" base plates with (4) ¾\" F1554 anchor rods and hairpin anchor reinforcement",
+      "Lateral system: L3×3×¼ vertical and roof X-bracing, 61.0 kips E-W and 40.5 kips N-S at the roof",
+      "600S200-97 cold-formed steel studs at 12\" and 16\" o.c., storefront head girts, parapets and opening headers",
+      "24-column load and uplift table, spread footings F1–F3, perimeter turndown footing and slab-on-grade",
+      "Truss-to-column, chord splice, panel point, brace gusset and base plate connection details"
+    ],
+    "codes": [
+      "2024 IBC (Georgia)",
+      "ASCE 7-22",
+      "AISC 360-22",
+      "AISI S100 / S240",
+      "ACI 318-19"
+    ],
+    "software": [],
+    "cover": "assets/projects/steel-convenience-store-georgia/cover.webp",
+    "coverIndex": 0,
+    "sheets": [
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s01.webp",
+        "caption": "Truss elevations and building section · S-4",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s02.webp",
+        "caption": "Foundation plan and column load table · S-1",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s03.webp",
+        "caption": "Roof framing plan and truss schedule · S-2",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s04.webp",
+        "caption": "Roof bracing plan and braced frame elevations · S-3",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s05.webp",
+        "caption": "Steel connection details · S-6",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s06.webp",
+        "caption": "Foundation and base plate details · S-5",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s07.webp",
+        "caption": "Cold-formed steel wall and roof details · S-7",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-convenience-store-georgia/s08.webp",
+        "caption": "Calculation · braced frames, roof bracing and collectors",
+        "portrait": true
+      }
+    ],
+    "card": "assets/projects/steel-convenience-store-georgia/card.webp"
+  },
+  {
+    "id": "metal-building-foundation-maine",
+    "title": "Foundation for a 50' x 100' Pre-Engineered Metal Building",
+    "city": "Maine",
+    "category": "Foundations & Special Structures",
+    "featured": true,
+    "size": "50'×100' clear-span frames at 20' · 63 psf roof snow · 4' frost depth",
+    "summary": "Foundation package for a pre-engineered metal building in a 90 psf ground snow area: frost walls, pilasters, spread footings, anchor rods and an insulated slab, designed for the frame reactions given by the metal building supplier.",
+    "scope": [
+      "10\" frost wall, 4'-0\" high, on a continuous footing with bottom of footing 4'-4\" below grade",
+      "Pilasters P-1 to P-3 and footings F-1 / F-2 at every frame, endwall and door jamb column",
+      "Frame thrust of 28.8 kips (factored) tied into the slab with #6 hairpins",
+      "Anchor rod plan, schedule and setting template; concrete breakout checked to ACI 318 Chapter 17",
+      "6\" slab over R-10 insulation, checked for a 250 psf uniform load, rack posts and lift-truck wheels",
+      "Joint, sleeve, hairpin, re-entrant corner and reinforcing lap details"
+    ],
+    "codes": [
+      "IBC 2021 (MUBEC)",
+      "ASCE 7-16",
+      "ACI 318-19",
+      "ACI 360R-10"
+    ],
+    "software": [],
+    "cover": "assets/projects/metal-building-foundation-maine/cover.webp",
+    "coverIndex": 0,
+    "sheets": [
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s01.webp",
+        "caption": "Foundation plan and schedules · S-1",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s02.webp",
+        "caption": "Anchor rod plan, schedule and column reactions · S-2",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s03.webp",
+        "caption": "Frost wall, column and door sections · S-3",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s04.webp",
+        "caption": "Pilaster, hairpin, joint and reinforcing details · S-4",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s05.webp",
+        "caption": "Calculation · frame column load path and bearing",
+        "portrait": true
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s06.webp",
+        "caption": "Calculation · anchor rod breakout",
+        "portrait": true
+      },
+      {
+        "src": "assets/projects/metal-building-foundation-maine/s07.webp",
+        "caption": "Calculation · summary of design checks",
+        "portrait": true
+      }
+    ],
+    "card": "assets/projects/metal-building-foundation-maine/card.webp"
+  },
+  {
+    "id": "steel-girder-line-brooklyn",
+    "title": "Two-Level Steel Girder Line and Wall Bearing Connections",
+    "city": "Brooklyn, NY",
+    "category": "Connections & Anchorage",
+    "featured": true,
+    "size": "48' girder line on two levels · W10×30 girders · HSS 4×4×½ posts",
+    "summary": "Structural steel for the cellar and rear extension of an existing Brooklyn house: two stacked girder lines on HSS posts, new footings below the cellar slab, and anchored bearing plates that let the girders bear on the foundation walls without end posts.",
+    "scope": [
+      "W10×30 girders and W10×22 stair trimmers on two levels, with stacked HSS 4×4×½ posts",
+      "Wall bearing plate WBP-1 (PL ¾×8×12) in a cut wall pocket, anchored for 1.40 kips of uplift from pattern live load",
+      "Post cap, base plate, web stiffener and double-angle beam-to-beam connections",
+      "Post footings 5'-0\" to 6'-0\" square, widened rear wall footing and dowels to the existing footing",
+      "Post load takedown, shoring notes and a construction sequence for work below the existing floor",
+      "3D frame model of the girder system in STAAD.Pro and a report on the preliminary design"
+    ],
+    "codes": [
+      "2022 NYC Building Code",
+      "ASCE 7-16",
+      "AISC 360-16",
+      "ACI 318-14",
+      "NDS-2018"
+    ],
+    "software": [
+      "STAAD.Pro"
+    ],
+    "cover": "assets/projects/steel-girder-line-brooklyn/cover.webp",
+    "coverIndex": 0,
+    "sheets": [
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s01.webp",
+        "caption": "Steel connection details · S-4",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s02.webp",
+        "caption": "Cellar ceiling framing plan and schedules · S-2",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s03.webp",
+        "caption": "1st floor ceiling framing and girder line elevation · S-3",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s04.webp",
+        "caption": "Foundation plan and schedule · S-1",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s05.webp",
+        "caption": "Foundation details · S-5",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s06.webp",
+        "caption": "Calculation · summary of member checks",
+        "portrait": true
+      },
+      {
+        "src": "assets/projects/steel-girder-line-brooklyn/s07.webp",
+        "caption": "Calculation · wall bearing plate and anchorage",
+        "portrait": true
+      }
+    ],
+    "card": "assets/projects/steel-girder-line-brooklyn/card.webp"
+  },
+  {
+    "id": "two-story-addition-scottsdale",
+    "title": "Two-Story Addition and Whole-House Remodel",
+    "city": "Scottsdale, AZ",
+    "category": "Additions, Remodels & Repairs",
+    "featured": true,
+    "size": "New kitchen, bedroom wing and 2nd-floor suite extension",
+    "summary": "Structural design for additions on three sides of a large two-story house, with a new second-floor extension over the kitchen, bearing walls removed on the first floor and new framing tied into the existing roof, floor and foundations.",
+    "scope": [
+      "Triple 1¾×11⅞ LVL beams RB-1 / RB-2 carrying the new second-floor wall, floor and roof",
+      "Removed bearing walls replaced with LVL drop beams on new posts and pad footings",
+      "Eleven wood shear walls on two levels with HDU5 / HDU8 hold-downs, designed for 105 mph wind",
+      "2×12 roof and floor joists, LVL roof beam, ledgers, collectors and straps to the existing roof",
+      "New footings and slabs doweled into the existing foundation",
+      "Full building sections, wall, header, hardware and shear wall schedules, and framing details"
+    ],
+    "codes": [
+      "2021 IBC / IRC",
+      "2021 IEBC",
+      "ASCE 7-16",
+      "NDS-2018",
+      "SDPWS-2021",
+      "ACI 318-19"
+    ],
+    "software": [],
+    "cover": "assets/projects/two-story-addition-scottsdale/cover.webp",
+    "coverIndex": 0,
+    "sheets": [
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s01.webp",
+        "caption": "Second floor framing plan and schedules · S-3",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s02.webp",
+        "caption": "First floor wall layout and shear wall schedules · S-2",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s03.webp",
+        "caption": "Foundation plan · S-1",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s04.webp",
+        "caption": "Roof framing plan · S-4",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s05.webp",
+        "caption": "Building section through the addition · S-7",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s06.webp",
+        "caption": "Shear transfer and hold-down details · S-10",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s07.webp",
+        "caption": "Framing details · S-11",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/two-story-addition-scottsdale/s08.webp",
+        "caption": "Calculation · LVL beams under the second-floor wall",
+        "portrait": true
+      }
+    ],
+    "card": "assets/projects/two-story-addition-scottsdale/card.webp"
+  },
+  {
+    "id": "duplex-crawl-space-foundation-missouri",
+    "title": "Duplex Crawl Space Foundation and Floor Framing",
+    "city": "Lebanon, MO",
+    "category": "Residential & ADU",
+    "size": "62'-0\"×58'-4\" two-family building",
+    "summary": "Crawl space foundation and first-floor framing for a new side-by-side duplex: reinforced stem walls, a full-depth party wall foundation, concrete piers under dropped girders and one-piece I-joists over both spans.",
+    "scope": [
+      "8\" and 12\" stem walls on 24\" continuous footings, 2'-0\" frost depth",
+      "20\" party wall stem with bearing shelves for each unit and a curb for the 1-hour wall",
+      "11⅞\" TJI 210 joists at 16\" o.c., continuous over (3) 2×10 girders on 12\" piers",
+      "Crawl space ventilation, access and vapor retarder schedule to IRC R408",
+      "Garage slabs, stoops, stepped footing, girder pocket and anchor bolt details",
+      "Joist, girder, footing, pier and sill anchorage calculations"
+    ],
+    "codes": [
+      "2024 IRC / IBC",
+      "ASCE 7-22",
+      "NDS-2024",
+      "ACI 318-19"
+    ],
+    "software": [],
+    "cover": "assets/projects/duplex-crawl-space-foundation-missouri/cover.webp",
+    "coverIndex": 0,
+    "sheets": [
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s01.webp",
+        "caption": "Foundation plan and schedules · S-1",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s02.webp",
+        "caption": "First floor framing plan · S-2",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s03.webp",
+        "caption": "Building section and foundation sections · S-3",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s04.webp",
+        "caption": "Foundation and framing details · S-4",
+        "portrait": false
+      },
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s05.webp",
+        "caption": "Calculation · girder G1 analysis",
+        "portrait": true
+      },
+      {
+        "src": "assets/projects/duplex-crawl-space-foundation-missouri/s06.webp",
+        "caption": "Calculation · two-span I-joist envelope",
+        "portrait": true
+      }
+    ],
+    "card": "assets/projects/duplex-crawl-space-foundation-missouri/card.webp"
+  },
+  {
     "id": "steel-tubular-building-missouri",
     "title": "40' × 60' Fully Enclosed Steel Tubular Building",
     "city": "Pleasant Hill, MO",
@@ -267,7 +597,7 @@ window.PROJECTS = [
     "title": "Steel Truss Canopy on Wide-Flange Columns",
     "city": "Leonard, TX",
     "category": "Steel Structures",
-    "featured": true,
+    "featured": false,
     "size": "Mono-slope steel truss roof · W12 columns",
     "summary": "A mono-slope steel roof structure: HSS trusses spanning between W12×30 columns and W10×30 beams tied to existing masonry walls, analysed in Tekla Structural Designer.",
     "scope": [
@@ -675,7 +1005,7 @@ window.PROJECTS = [
     "title": "Cleanroom Partition Walls & Steel Door Headers",
     "city": "Brooksville, FL",
     "category": "Commercial & Industrial",
-    "featured": true,
+    "featured": false,
     "size": "Manufacturing facility · cold-formed steel",
     "summary": "Structural design of new cleanroom partition walls inside an operating manufacturing facility: cold-formed steel studs, bracing to structure, and steel headers over every door opening.",
     "scope": [
@@ -926,7 +1256,7 @@ window.PROJECTS = [
     "title": "Podium Steel Wall Cover — Analysis & Connection Design",
     "city": "Dubai, UAE",
     "category": "Connections & Anchorage",
-    "featured": true,
+    "featured": false,
     "size": "4.23 m × 2.98 m chequered-plate cover",
     "summary": "Analysis model and connection design for a steel chequered-plate wall cover on a high-rise podium, including a consultant-comment response and an IDEA StatiCa connection check.",
     "scope": [
@@ -2158,7 +2488,7 @@ window.PROJECTS = [
     "title": "Whole-House Remodel with HSS Steel Posts",
     "city": "La Jolla, CA",
     "category": "Additions, Remodels & Repairs",
-    "featured": true,
+    "featured": false,
     "size": "Multi-level residence + carport",
     "summary": "Structural engineering for a single-family remodel on an irregular lot: new foundations, steel posts, bearing and shear walls, and a new carport.",
     "scope": [
