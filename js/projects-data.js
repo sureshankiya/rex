@@ -2668,41 +2668,6 @@ window.PROJECTS = [
     "card": "assets/projects/covered-patio-addition-michigan/card.webp"
   },
   {
-    "id": "clear-span-beam-oregon",
-    "hidden": true,
-    "title": "Clear-Span LVL Beam Installation",
-    "city": "Oregon",
-    "category": "Additions, Remodels & Repairs",
-    "size": "7\" × 11⅞\" LVL flush beam",
-    "summary": "A flush LVL beam that opens up a first-floor living space, with bearing on concrete and masonry walls and full connection details on a single sheet.",
-    "scope": [
-      "Clear-span beam keyplan, Sections A-A and B-B",
-      "7\" × 11⅞\" LVL flush beam with Simpson HUC710 hangers and 4×4×¼\" steel angles",
-      "6×8 header details; Ø5/8\" thru-bolts and expansion-bolt anchorage",
-      "Code compliance summary (OSSC 2018 / IBC 2018, SDC A) and load combinations"
-    ],
-    "codes": [
-      "OSSC / IBC 2018",
-      "ASCE 7-16",
-      "NDS-2018",
-      "ACI 318-14"
-    ],
-    "software": [
-      "AutoCAD",
-      "Tekla Tedds"
-    ],
-    "cover": "assets/projects/clear-span-beam-oregon/cover.webp",
-    "coverIndex": 0,
-    "sheets": [
-      {
-        "src": "assets/projects/clear-span-beam-oregon/s01.webp",
-        "caption": "Clear-span beam keyplan, sections and notes",
-        "portrait": false
-      }
-    ],
-    "card": "assets/projects/clear-span-beam-oregon/card.webp"
-  },
-  {
     "id": "garage-building-repair",
     "title": "Six-Bay Garage Building Repair",
     "city": "",
@@ -2755,46 +2720,6 @@ window.PROJECTS = [
       }
     ],
     "card": "assets/projects/garage-building-repair/card.webp"
-  },
-  {
-    "id": "lvl-beam-post-installation-kentucky",
-    "hidden": true,
-    "title": "Deck Beam & Post Replacement with LVL",
-    "city": "Kentucky",
-    "category": "Additions, Remodels & Repairs",
-    "size": "(2) 1¾\" × 7¼\" LVL beams on 6×6 posts",
-    "summary": "Replacement beams and posts for an existing deck: LVL beams on 6×6 posts with Simpson post caps and bases on precast concrete deck blocks, to the Kentucky building code.",
-    "scope": [
-      "(2) 1¾\" × 7¼\" LVL beam with staggered nailing and beam connection detail",
-      "6×6 posts with Simpson CC66 caps and IPC6Z bases on precast concrete deck blocks",
-      "Foundation plan and installation details",
-      "Design criteria: 2015 IBC / 2018 Kentucky Building Code, ASCE 7-10, 115 mph wind, 15 psf ground snow"
-    ],
-    "codes": [
-      "2015 IBC / 2018 KBC",
-      "ASCE 7-10",
-      "NDS",
-      "ACI 318-14"
-    ],
-    "software": [
-      "AutoCAD",
-      "Tekla Tedds"
-    ],
-    "cover": "assets/projects/lvl-beam-post-installation-kentucky/cover.webp",
-    "coverIndex": 0,
-    "sheets": [
-      {
-        "src": "assets/projects/lvl-beam-post-installation-kentucky/s01.webp",
-        "caption": "Beam installation, foundation plan and details · S1.1",
-        "portrait": false
-      },
-      {
-        "src": "assets/projects/lvl-beam-post-installation-kentucky/s02.webp",
-        "caption": "General structural notes · S1.0",
-        "portrait": false
-      }
-    ],
-    "card": "assets/projects/lvl-beam-post-installation-kentucky/card.webp"
   },
   {
     "id": "etabs-four-cell-octagonal-structure",
@@ -2895,37 +2820,5 @@ window.PROJECTS = [
     "cover": "assets/projects/slab-fe-design-circular-opening/cover.webp",
     "coverIndex": 0,
     "card": "assets/projects/slab-fe-design-circular-opening/card.webp"
-  },
-  {
-    "id": "rc-continuous-beam-en1992",
-    "hidden": true,
-    "title": "RC Continuous Beam with Cantilevers — EN 1992 Design",
-    "city": "",
-    "category": "Structural Analysis & Modelling",
-    "featured": false,
-    "size": "3 spans: 2.1 m cantilever · 6.5 m · 1.8 m cantilever",
-    "summary": "Analysis and design of a 250 × 500 mm reinforced-concrete beam over two supports with cantilevers at both ends, to EN 1992-1-1:2004.",
-    "scope": [
-      "Geometry: 6.5 m main span with 2.1 m and 1.8 m cantilevers, R 250 × 500 section, C30 concrete",
-      "Loading: permanent 20.3 kN/m and variable 15.5 kN/m plus self weight",
-      "Strength combination 1.35G + 1.5Q + 1.5RQ with deflection results",
-      "Member analysis and design in Tekla Tedds"
-    ],
-    "codes": [
-      "EN 1992-1-1:2004"
-    ],
-    "software": [
-      "Tekla Tedds"
-    ],
-    "sheets": [
-      {
-        "src": "assets/projects/rc-continuous-beam-en1992/cover.webp",
-        "caption": "Analysis page — geometry, loading and deflection",
-        "portrait": true
-      }
-    ],
-    "cover": "assets/projects/rc-continuous-beam-en1992/cover.webp",
-    "coverIndex": 0,
-    "card": "assets/projects/rc-continuous-beam-en1992/card.webp"
   }
 ];
