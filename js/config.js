@@ -11,7 +11,7 @@ window.FIRM = {
   /* Contact details shown across the site (header, footer, contact form). */
   email: "sureshankiya618@gmail.com",
   phone: "",                       // e.g. "(555) 123-4567"  (hidden while empty)
-  siteUrl: "https://rexengineering.tech",   // used for sitemap.xml / canonical links (tools/build_pages.py)
+  siteUrl: "https://rexengineering.tech",   // used for sitemap.xml / canonical links (tools/build.py)
   serviceArea: "Remote structural engineering for projects across the United States, India and internationally",
 
   /* Form-handling endpoint.  When set, the contact form posts to it; while empty it opens the
