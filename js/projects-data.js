@@ -1342,8 +1342,8 @@ window.PROJECTS = [
     "coverIndex": 0,
     "sheets": [
       {
-        "src": "assets/projects/steel-fence-anchorage-dubai/s01.webp",
-        "caption": "Connection visuals — SC-1 detailed connection",
+        "src": "assets/projects/steel-fence-anchorage-dubai/s06.webp",
+        "caption": "Connection visuals — typical steel joints",
         "portrait": true
       },
       {
@@ -1364,11 +1364,6 @@ window.PROJECTS = [
       {
         "src": "assets/projects/steel-fence-anchorage-dubai/s05.webp",
         "caption": "FEM steel connection verification",
-        "portrait": true
-      },
-      {
-        "src": "assets/projects/steel-fence-anchorage-dubai/s06.webp",
-        "caption": "Connection visuals — typical steel joints",
         "portrait": true
       }
     ],
