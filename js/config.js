@@ -9,7 +9,7 @@ window.FIRM = {
   principal: "Suresh A.",                // as shown on the public Fiverr profile; set "" to hide
 
   /* Contact details shown across the site (header, footer, contact form). */
-  email: "sureshankiya9982@gmail.com",
+  email: "sureshankiya618@gmail.com",
   phone: "",                       // e.g. "(555) 123-4567"  (hidden while empty)
   siteUrl: "https://rexengineering.tech",   // used for sitemap.xml / canonical links (tools/build_pages.py)
   serviceArea: "Remote structural engineering for projects across the United States, India and internationally",
@@ -18,7 +18,7 @@ window.FIRM = {
      visitor's email app.  FormSubmit needs no account: the first submission sends an activation
      e-mail to the address below - click "Activate Form" once.  FormSubmit's AJAX endpoint does not
      accept file uploads, so formUploads stays false (switch to a Formspree URL to allow uploads). */
-  formEndpoint: "https://formsubmit.co/ajax/sureshankiya9982@gmail.com",
+  formEndpoint: "https://formsubmit.co/ajax/sureshankiya618@gmail.com",
   formUploads: false,
 
   /* Shown on the About page only when filled in, e.g.
@@ -27,9 +27,9 @@ window.FIRM = {
 
   fiverr: {
     url: "https://www.fiverr.com/sureshankiya",
-    rating: 4.8,
-    reviews: 20,
-    responseTime: "4 hours",
+    rating: 4.9,
+    reviews: 25,
+    responseTime: "1 hour",
     since: 2020
   },
 

@@ -1985,7 +1985,7 @@ window.PROJECTS = [
       "AutoCAD"
     ],
     "cover": "assets/projects/adu-and-garage-chula-vista/cover.webp",
-    "coverIndex": 1,
+    "coverIndex": 6,
     "sheets": [
       {
         "src": "assets/projects/adu-and-garage-chula-vista/s01.webp",
