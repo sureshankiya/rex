@@ -52,10 +52,5 @@ window.FIRM = {
     "IS 456 (RCC)", "IS 800 (steel)", "IS 875 (loads)", "IS 1893 (seismic)"
   ],
   software: ["STAAD.Pro", "ETABS", "Tekla Structural Designer", "Tekla Tedds", "IDEA StatiCa",
-             "fischer C-FIX", "Enercalc", "AutoCAD"],
-
-  stats: {
-    states: 9,        // CA, TX, MO, LA, MI, OR, FL, GA, KY - update as the portfolio grows
-    countries: 4      // USA, India, UAE, Australia
-  }
+             "fischer C-FIX", "Enercalc", "AutoCAD"]
 };

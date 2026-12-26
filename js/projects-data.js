@@ -11,11 +11,11 @@ window.CATEGORIES = [
 window.PROJECTS = [
   {
     "id": "steel-tubular-building-missouri",
-    "title": "40′ × 60′ Fully Enclosed Steel Tubular Building",
+    "title": "40' × 60' Fully Enclosed Steel Tubular Building",
     "city": "Pleasant Hill, MO",
     "category": "Steel Structures",
     "featured": true,
-    "size": "40′ × 60′ · 16′ eave · 2,400 sq ft",
+    "size": "40' × 60' · 16' eave · 2,400 sq ft",
     "summary": "Engineered tubular-steel building designed for 140 mph wind: trusses, columns, purlins, base-rail anchorage and slab foundation.",
     "scope": [
       "Design loads: 140 mph ultimate wind, Exposure C, Risk Category II, 5 psf ground snow, 12 psf roof live",
@@ -76,18 +76,19 @@ window.PROJECTS = [
         "caption": "Connection details · S11",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/steel-tubular-building-missouri/card.webp"
   },
   {
     "id": "steel-tubular-carport-texas",
-    "title": "40′ × 80′ Steel Tubular Carport Building",
+    "title": "40' × 80' Steel Tubular Carport Building",
     "city": "Riviera, TX",
     "category": "Steel Structures",
-    "size": "40′ × 80′ · 16′ eave · 3,200 sq ft",
+    "size": "40' × 80' · 16' eave · 3,200 sq ft",
     "summary": "Long-span tubular-steel carport / utility building designed for 145 mph wind, with laced columns, trusses, purlins and slab foundation.",
     "scope": [
       "Design loads: 145 mph ultimate wind, Exposure C, Risk Category II, 5 psf ground snow",
-      "Foundation, column, truss and purlin layout plans for an 80′ length",
+      "Foundation, column, truss and purlin layout plans for an 80' length",
       "Ladder-leg / laced tubular columns and trusses with full member legend",
       "Truss-to-post and roof-rafter connection details"
     ],
@@ -143,7 +144,8 @@ window.PROJECTS = [
         "caption": "Connection details · S11",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/steel-tubular-carport-texas/card.webp"
   },
   {
     "id": "steel-porch-louisiana",
@@ -201,7 +203,8 @@ window.PROJECTS = [
         "caption": "Roof system isometric",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/steel-porch-louisiana/card.webp"
   },
   {
     "id": "open-air-pavilion-mcfarland",
@@ -256,7 +259,8 @@ window.PROJECTS = [
         "caption": "Beam connection details · S-6",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/open-air-pavilion-mcfarland/card.webp"
   },
   {
     "id": "steel-truss-canopy-texas",
@@ -270,7 +274,7 @@ window.PROJECTS = [
       "W12×30 columns and W10×30 (A992) beams with bolted plate connections to the existing masonry walls",
       "HSS 2½×2½×³⁄₁₆ truss chords and webs, HSS 5×5×³⁄₁₆ members and HSS 2×2×⅛ purlins",
       "3D analysis and member design of the truss frame in Tekla Structural Designer",
-      "Column base plates, anchor bolts and pad footings PB1–PB4 (3′×3′ and 4′×4′, 12″ deep)",
+      "Column base plates, anchor bolts and pad footings PB1–PB4 (3'×3' and 4'×4', 12\" deep)",
       "Layout plan, elevations, truss / purlin layout and foundation plan"
     ],
     "codes": [
@@ -326,19 +330,20 @@ window.PROJECTS = [
         "caption": "Calculation · pad footing design",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/steel-truss-canopy-texas/card.webp"
   },
   {
     "id": "metal-building-gulf-coast-texas",
-    "title": "20′ × 36′ Metal Building for 150 mph Wind",
+    "title": "20' × 36' Metal Building for 150 mph Wind",
     "city": "Groves, TX",
     "category": "Steel Structures",
-    "size": "20′ × 36′ · 12′ eave · 720 sq ft",
+    "size": "20' × 36' · 12' eave · 720 sq ft",
     "summary": "A tubular-steel metal building on the Texas Gulf Coast designed for a 150 mph ultimate wind speed, with single-leg frames, purlins, slab and base-rail anchorage.",
     "scope": [
       "Design criteria: IBC 2021, 150 mph ultimate wind (Exposure C), 20 psf design snow load",
       "Foundation plan with strip footing, column, rafter and purlin layout plans",
-      "Single-leg 2½″×2½″×14 ga tubular columns and rafters at 5′-0″ frame spacing",
+      "Single-leg 2½\"×2½\"×14 ga tubular columns and rafters at 5'-0\" frame spacing",
       "Side-wall framing sections, slab / grade anchorage and connection details"
     ],
     "codes": [
@@ -394,7 +399,8 @@ window.PROJECTS = [
         "caption": "Connection details",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/metal-building-gulf-coast-texas/card.webp"
   },
   {
     "id": "steel-portal-frame-mezzanine",
@@ -468,7 +474,8 @@ window.PROJECTS = [
         "caption": "Base plate and connection details, footing schedule",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/steel-portal-frame-mezzanine/card.webp"
   },
   {
     "id": "restaurant-remodel-escondido",
@@ -525,7 +532,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/restaurant-remodel-escondido/card.webp"
   },
   {
     "id": "storage-building-escondido",
@@ -594,7 +602,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/storage-building-escondido/card.webp"
   },
   {
     "id": "campus-storage-building-spring-valley",
@@ -658,7 +667,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet · CMU wall (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/campus-storage-building-spring-valley/card.webp"
   },
   {
     "id": "cleanroom-partitions-florida",
@@ -670,7 +680,7 @@ window.PROJECTS = [
     "summary": "Structural design of new cleanroom partition walls inside an operating manufacturing facility: cold-formed steel studs, bracing to structure, and steel headers over every door opening.",
     "scope": [
       "Existing and new wall plans, wall elevations and connection details",
-      "400S162-54 cold-formed steel studs with 1½″ cold-rolled channel bracing at 4′-0″ O.C.",
+      "400S162-54 cold-formed steel studs with 1½\" cold-rolled channel bracing at 4'-0\" O.C.",
       "Steel door headers designed for each opening (D100–D108) to AISC 360",
       "Wall area-load and stud checks to AISI S100 under Florida Building Code wind and seismic provisions"
     ],
@@ -722,7 +732,8 @@ window.PROJECTS = [
         "caption": "Calculation · wall area loads and CFS studs",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/cleanroom-partitions-florida/card.webp"
   },
   {
     "id": "cold-formed-steel-medical-facility",
@@ -732,9 +743,9 @@ window.PROJECTS = [
     "size": "Medical facility interior · CFS framing",
     "summary": "Cold-formed steel wall and ceiling framing for a medical-facility interior, with C8×18.75 channel beams, CFS ceiling joists, slab-on-ground foundations and connection details.",
     "scope": [
-      "Foundation plan with 4″ slab on ground and ½″Ø adhesive anchors @ 24″ O.C.",
-      "Wall layout and elevations for 362S162-68 cold-formed steel stud walls @ 16″ O.C.",
-      "Ceiling structural plans with C8×18.75 channels (2 rows #10 screws @ 16″) and 800S200-68 CFS joists",
+      "Foundation plan with 4\" slab on ground and ½\"Ø adhesive anchors @ 24\" O.C.",
+      "Wall layout and elevations for 362S162-68 cold-formed steel stud walls @ 16\" O.C.",
+      "Ceiling structural plans with C8×18.75 channels (2 rows #10 screws @ 16\") and 800S200-68 CFS joists",
       "Cold-formed steel details: tracks, bridging, clips and strapping against beam rotation",
       "Calculations for steel beams (AISC 360), CFS joists and studs (AISI S100 / S240) and footings (ACI 318)"
     ],
@@ -803,7 +814,8 @@ window.PROJECTS = [
         "caption": "Calculation · cold-formed steel wall studs",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/cold-formed-steel-medical-facility/card.webp"
   },
   {
     "id": "g3-multipurpose-hall-karnal",
@@ -855,7 +867,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/g3-multipurpose-hall-karnal/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/g3-multipurpose-hall-karnal/card.webp"
   },
   {
     "id": "public-toilet-block-india",
@@ -905,7 +918,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/public-toilet-block-india/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/public-toilet-block-india/card.webp"
   },
   {
     "id": "podium-steel-wall-cover-dubai",
@@ -968,7 +982,8 @@ window.PROJECTS = [
         "caption": "IDEA StatiCa — connection check summary",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/podium-steel-wall-cover-dubai/card.webp"
   },
   {
     "id": "steel-fence-anchorage-dubai",
@@ -1026,7 +1041,8 @@ window.PROJECTS = [
         "caption": "Connection visuals — typical steel joints",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/steel-fence-anchorage-dubai/card.webp"
   },
   {
     "id": "two-level-structure-foundations-georgia",
@@ -1036,7 +1052,7 @@ window.PROJECTS = [
     "size": "2 levels · 2,448 sq ft",
     "summary": "A 3D Tekla Structural Designer model of a two-level framed structure, used to derive foundation reactions and design the isolated footings.",
     "scope": [
-      "3D analysis model: two levels (1,224 sq ft each), 15′-5″ high, with full load combinations",
+      "3D analysis model: two levels (1,224 sq ft each), 15'-5\" high, with full load combinations",
       "Seismic loading summary to ASCE 7-16 (Site Class C, Risk Category II)",
       "Foundation reactions exported per load case",
       "Isolated footing analysis and design to ACI 318-14"
@@ -1078,7 +1094,8 @@ window.PROJECTS = [
         "caption": "Calculation · footing checks",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/two-level-structure-foundations-georgia/card.webp"
   },
   {
     "id": "rcc-framed-structure-is456",
@@ -1120,7 +1137,8 @@ window.PROJECTS = [
         "caption": "Column, beam, footing and slab layout plans",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/rcc-framed-structure-is456/card.webp"
   },
   {
     "id": "shipping-container-house-australia",
@@ -1170,7 +1188,8 @@ window.PROJECTS = [
         "caption": "Report · shower-recess floor modification",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/shipping-container-house-australia/card.webp"
   },
   {
     "id": "container-coffee-stand",
@@ -1180,7 +1199,7 @@ window.PROJECTS = [
     "size": "Cold-formed steel walls · strip footings",
     "summary": "Calculations for a container-based coffee stand: cold-formed steel wall studs for each elevation and the strip footings beneath them.",
     "scope": [
-      "Front, rear and side walls in 600S162-97 cold-formed steel studs @ 16″ O.C. (12′ walls)",
+      "Front, rear and side walls in 600S162-97 cold-formed steel studs @ 16\" O.C. (12' walls)",
       "Combined axial and lateral (35 psf) stud checks to AISI S100 (ASD)",
       "Strip footing analysis and design for each wall line (ACI 318)"
     ],
@@ -1214,7 +1233,8 @@ window.PROJECTS = [
         "caption": "Calculation · side wall strip footing",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/container-coffee-stand/card.webp"
   },
   {
     "id": "detached-adu-san-diego",
@@ -1279,7 +1299,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet · wood shear wall design (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/detached-adu-san-diego/card.webp"
   },
   {
     "id": "two-story-house-spring-valley",
@@ -1351,7 +1372,8 @@ window.PROJECTS = [
         "caption": "Garage foundation plan · S-5",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/two-story-house-spring-valley/card.webp"
   },
   {
     "id": "garage-to-adu-san-bernardino",
@@ -1418,7 +1440,8 @@ window.PROJECTS = [
         "caption": "Typical details · S-8",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/garage-to-adu-san-bernardino/card.webp"
   },
   {
     "id": "jadu-permitting-encinitas",
@@ -1487,7 +1510,8 @@ window.PROJECTS = [
         "caption": "Calculation report · shear wall schedule and seismic design",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/jadu-permitting-encinitas/card.webp"
   },
   {
     "id": "adu-over-garage-escondido",
@@ -1545,7 +1569,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/adu-over-garage-escondido/card.webp"
   },
   {
     "id": "art-studio-to-adu-poway",
@@ -1607,7 +1632,8 @@ window.PROJECTS = [
         "caption": "Roof framing connection details · S-6",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/art-studio-to-adu-poway/card.webp"
   },
   {
     "id": "adu-and-garage-chula-vista",
@@ -1671,7 +1697,8 @@ window.PROJECTS = [
         "caption": "Foundation plan · 8",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/adu-and-garage-chula-vista/card.webp"
   },
   {
     "id": "adu-over-jadu-spring-valley",
@@ -1722,7 +1749,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/adu-over-jadu-spring-valley/card.webp"
   },
   {
     "id": "garage-to-adu-loft-manteca",
@@ -1779,7 +1807,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/garage-to-adu-loft-manteca/card.webp"
   },
   {
     "id": "detached-adu-el-cajon",
@@ -1842,7 +1871,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/detached-adu-el-cajon/card.webp"
   },
   {
     "id": "covered-carport-indian-wells",
@@ -1899,7 +1929,8 @@ window.PROJECTS = [
         "caption": "Typical deck / roof details · S6",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/covered-carport-indian-wells/card.webp"
   },
   {
     "id": "g1-rcc-residential-building-india",
@@ -1967,7 +1998,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/g1-rcc-residential-building-india/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/g1-rcc-residential-building-india/card.webp"
   },
   {
     "id": "g3-rcc-apartment-building-india",
@@ -2055,7 +2087,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/g3-rcc-apartment-building-india/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/g3-rcc-apartment-building-india/card.webp"
   },
   {
     "id": "master-bedroom-addition-spring-valley",
@@ -2117,7 +2150,8 @@ window.PROJECTS = [
         "caption": "Calculation sheet · wood shear wall design (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/master-bedroom-addition-spring-valley/card.webp"
   },
   {
     "id": "whole-house-remodel-la-jolla",
@@ -2188,15 +2222,16 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/whole-house-remodel-la-jolla/card.webp"
   },
   {
     "id": "garage-addition-la-mesa",
     "title": "Attached Garage Addition",
     "city": "La Mesa, CA",
     "category": "Additions, Remodels & Repairs",
-    "size": "20′ × 24′ · 472 sq ft",
-    "summary": "A new 20′×24′ garage added to the side of an existing house, with a new foundation and roof framing tied into the existing structure.",
+    "size": "20' × 24' · 472 sq ft",
+    "summary": "A new 20'×24' garage added to the side of an existing house, with a new foundation and roof framing tied into the existing structure.",
     "scope": [
       "Wall layout, foundation and roof framing plans",
       "Wall elevations and typical wall details",
@@ -2255,14 +2290,15 @@ window.PROJECTS = [
         "caption": "Calculation sheet (Tekla Tedds)",
         "portrait": true
       }
-    ]
+    ],
+    "card": "assets/projects/garage-addition-la-mesa/card.webp"
   },
   {
     "id": "covered-patio-addition-michigan",
     "title": "Covered Patio Addition with LVL Beams",
     "city": "Macomb, MI",
     "category": "Additions, Remodels & Repairs",
-    "size": "23′ × 14′-6″ patio roof",
+    "size": "23' × 14'-6\" patio roof",
     "summary": "A new patio roof tied to an existing house, framed with 6×6 posts, triple LVL beams and an 8:12 engineered-wood roof.",
     "scope": [
       "Foundation plan with new footings and reuse of existing footings",
@@ -2303,14 +2339,15 @@ window.PROJECTS = [
         "caption": "Typical connection details",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/covered-patio-addition-michigan/card.webp"
   },
   {
     "id": "clear-span-beam-oregon",
     "title": "Clear-Span LVL Beam Installation",
     "city": "Oregon",
     "category": "Additions, Remodels & Repairs",
-    "size": "7″ × 11⅞″ LVL flush beam",
+    "size": "7\" × 11⅞\" LVL flush beam",
     "summary": "A flush LVL beam that opens up a first-floor living space, with bearing on concrete and masonry walls and full connection details on a single sheet.",
     "scope": [
       "Clear-span beam keyplan, Sections A-A and B-B",
@@ -2336,7 +2373,8 @@ window.PROJECTS = [
         "caption": "Clear-span beam keyplan, sections and notes",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/clear-span-beam-oregon/card.webp"
   },
   {
     "id": "garage-building-repair",
@@ -2389,17 +2427,18 @@ window.PROJECTS = [
         "caption": "Roof framing plans · S6",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/garage-building-repair/card.webp"
   },
   {
     "id": "lvl-beam-post-installation-kentucky",
     "title": "Deck Beam & Post Replacement with LVL",
     "city": "Kentucky",
     "category": "Additions, Remodels & Repairs",
-    "size": "(2) 1¾″ × 7¼″ LVL beams on 6×6 posts",
+    "size": "(2) 1¾\" × 7¼\" LVL beams on 6×6 posts",
     "summary": "Replacement beams and posts for an existing deck: LVL beams on 6×6 posts with Simpson post caps and bases on precast concrete deck blocks, to the Kentucky building code.",
     "scope": [
-      "(2) 1¾″ × 7¼″ LVL beam with staggered nailing and beam connection detail",
+      "(2) 1¾\" × 7¼\" LVL beam with staggered nailing and beam connection detail",
       "6×6 posts with Simpson CC66 caps and IPC6Z bases on precast concrete deck blocks",
       "Foundation plan and installation details",
       "Design criteria: 2015 IBC / 2018 Kentucky Building Code, ASCE 7-10, 115 mph wind, 15 psf ground snow"
@@ -2427,7 +2466,8 @@ window.PROJECTS = [
         "caption": "General structural notes · S1.0",
         "portrait": false
       }
-    ]
+    ],
+    "card": "assets/projects/lvl-beam-post-installation-kentucky/card.webp"
   },
   {
     "id": "etabs-four-cell-octagonal-structure",
@@ -2464,7 +2504,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/etabs-four-cell-octagonal-structure/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/etabs-four-cell-octagonal-structure/card.webp"
   },
   {
     "id": "multi-storey-frame-shear-wall-model",
@@ -2499,7 +2540,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/multi-storey-frame-shear-wall-model/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/multi-storey-frame-shear-wall-model/card.webp"
   },
   {
     "id": "slab-fe-design-circular-opening",
@@ -2524,7 +2566,8 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/slab-fe-design-circular-opening/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/slab-fe-design-circular-opening/card.webp"
   },
   {
     "id": "rc-continuous-beam-en1992",
@@ -2554,6 +2597,7 @@ window.PROJECTS = [
       }
     ],
     "cover": "assets/projects/rc-continuous-beam-en1992/cover.webp",
-    "coverIndex": 0
+    "coverIndex": 0,
+    "card": "assets/projects/rc-continuous-beam-en1992/card.webp"
   }
 ];
